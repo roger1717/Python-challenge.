@@ -11,6 +11,7 @@ def generar_pares (limites):
 print (generar_pares(10))
 """
 
+# yield cumple con ayudar a mejorar y disminuir la cantidad de espacio en memoria 
 def generar_par(rango):
     num = 0
     while num < rango:

@@ -1,3 +1,10 @@
+# Ejercicio sencillo para hallar el resultado elevado al cuadrado de un numero. 
+n = 5
+
+for x in range (0,n):
+    print(x**2)
+
+    
 """
 mi_email = input("introduce el email    = ")
 contador = 0
@@ -20,13 +27,12 @@ if contador == 3:
 else: 
     print ("el correo no es valido")
 
-
+"""
 for letra in "python":
     if letra == "h":  
         continue         # se usa para que salte la siguiente condicion es decir el print
         print ("estas viendo la letra  = " + letra)
 
-"""
 
 palabra = ("hola me llamo roger")     #conteo de palabras sin contar los espacios
 contador = 0 
